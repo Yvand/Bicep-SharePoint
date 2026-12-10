@@ -426,7 +426,7 @@ var sharePointSubscriptionBits = [
     Label: 'SPLatest'
     Packages: [
       {
-        DownloadUrl: 'https://download.microsoft.com/download/7df63f79-d9e8-4523-9be2-f6cd35a09548/uber-subscription-kb5002945-fullfile-x64-glb.exe'
+        DownloadUrl: 'https://download.microsoft.com/download/2c203b5e-c8ac-48e8-a234-63b6aa070999/uber-subscription-kb5002953-fullfile-x64-glb.exe'
       }
     ]
   }
